@@ -1,0 +1,4 @@
+{
+	"folders": ["agents", "memory", "tools"],
+	"files": [{ "path": "main.py" }, { "path": "config.yaml" }]
+}

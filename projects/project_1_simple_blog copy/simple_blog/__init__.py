@@ -1,0 +1,1 @@
+# simple_blog/__init__.py
